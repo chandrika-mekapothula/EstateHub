@@ -1,0 +1,48 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 24px;
+    background: #1f2937;
+    color: #fff;
+}
+
+.title {
+    margin: 0;
+    font-size: 22px;
+}
+
+.userSection {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.userInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.userName {
+    font-weight: 600;
+}
+
+.userEmail {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.signOutBtn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #dc2626;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.signOutBtn:hover {
+    background: #b91c1c;
+}

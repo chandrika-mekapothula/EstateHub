@@ -1,0 +1,40 @@
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #f3f4f6;
+}
+
+.card {
+    background: #fff;
+    padding: 48px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.title {
+    margin: 0 0 8px;
+    font-size: 28px;
+    color: #111827;
+}
+
+.subtitle {
+    margin: 0 0 24px;
+    color: #6b7280;
+}
+
+.ssoButton {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.ssoButton:hover {
+    background: #1d4ed8;
+}

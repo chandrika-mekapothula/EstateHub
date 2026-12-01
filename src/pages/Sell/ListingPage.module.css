@@ -1,0 +1,9 @@
+.page {
+    max-width: 1200px;
+}
+
+.heading {
+    margin: 0 0 20px;
+    font-size: 22px;
+    color: #111827;
+}
