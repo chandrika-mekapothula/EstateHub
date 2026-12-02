@@ -2,16 +2,18 @@
 import { NavLink } from 'react-router-dom'
 import useAuth from '../../hooks/useAuth'
 import type { Screens } from '../../types/User.type'
-import styles from './SideLayout.module.css'
+import styles from './NavBar.module.css'
 
 const navItems: { screen: Screens; label: string; path: string }[] = [
+    { screen: 'home', label: 'Home', path: '/home' },
     { screen: 'buy', label: 'Buy', path: '/buy' },
     { screen: 'sell', label: 'Sell', path: '/sell' },
     { screen: 'rent', label: 'Rent', path: '/rent' },
     { screen: 'loans', label: 'Loans', path: '/loans' },
+    { screen: 'tools', label: 'Tools', path: '/tools' },
 ]
 
-const SideLayout = () => {
+const NavBar = () => {
     const { user } = useAuth()
 
     return (
@@ -33,4 +35,4 @@ const SideLayout = () => {
     )
 }
 
-export default SideLayout
+export default NavBar

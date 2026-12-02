@@ -1,12 +1,13 @@
-
 import { Route, Routes } from 'react-router-dom'
 import Login from '../pages/Login/Login'
 import MainLayout from '../components/MainLayout/MainLayout'
 import ProtectedRoute from '../components/ProtectedRoute/ProtectedRoute'
+import Home from '../pages/Home/Home'
 import Buy from '../pages/Buy/Buy'
 import Sell from '../pages/Sell/Sell'
 import Rent from '../pages/Rent/Rent'
 import Loans from '../pages/Loans/Loans'
+import Tools from '../pages/Tools/Tools'
 import UnAuthorized from '../pages/unAuthorized/unAuthorized'
 import NotFound from '../pages/NotFound/NotFound'
 
@@ -15,6 +16,9 @@ const AppRoutes = () => {
         <Routes>
             <Route path='/' element={<Login />} />
             <Route element={<MainLayout />}>
+                <Route element={<ProtectedRoute screen='home' />}>
+                    <Route path='/home' element={<Home />} />
+                </Route>
                 <Route element={<ProtectedRoute screen='buy' />}>
                     <Route path='/buy' element={<Buy />} />
                 </Route>
@@ -26,6 +30,9 @@ const AppRoutes = () => {
                 </Route>
                 <Route element={<ProtectedRoute screen='loans' />}>
                     <Route path='/loans' element={<Loans />} />
+                </Route>
+                <Route element={<ProtectedRoute screen='tools' />}>
+                    <Route path='/tools' element={<Tools />} />
                 </Route>
             </Route>
             <Route path='/unAuthorized' element={<UnAuthorized />} />

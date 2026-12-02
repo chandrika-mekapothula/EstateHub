@@ -1,4 +1,4 @@
-export type Screens = "buy" | "sell" | "rent" | "loans"
+export type Screens = "home" | "buy" | "sell" | "rent" | "loans" | "tools"
 export interface User {
     id: string;
     name: string;

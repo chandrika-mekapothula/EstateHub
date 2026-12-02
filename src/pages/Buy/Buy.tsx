@@ -1,4 +1,3 @@
-
 import { properties } from '../../data/properties'
 import PropertyBrowser from '../../components/PropertyBrowser/PropertyBrowser'
 import styles from './ListingPage.module.css'
@@ -8,7 +7,7 @@ const Buy = () => {
     return (
         <div className={styles.page}>
             <h2 className={styles.heading}>Buy Properties</h2>
-            <PropertyBrowser properties={buyProperties} mode="buy" />
+            <PropertyBrowser properties={buyProperties} />
         </div>
     )
 }

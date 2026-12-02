@@ -6,9 +6,11 @@ export const userData: User = {
     "email": "chandrika@gmail.com",
     "role": "Admin",
     "accessibleScreens": [
+        "home",
         "buy",
         "sell",
         "rent",
-        "loans"
+        "loans",
+        "tools"
     ]
 };

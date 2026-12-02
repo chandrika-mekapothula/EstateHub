@@ -1,0 +1,73 @@
+.calculator {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.inputs {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    align-items: flex-end;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+    color: #4b5563;
+}
+
+.field input,
+.field select {
+    padding: 8px 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    min-width: 160px;
+}
+
+.checkboxField {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #374151;
+    padding-bottom: 8px;
+}
+
+.breakdown {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.resultItem {
+    flex: 1;
+    min-width: 160px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.resultLabel {
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.resultValue {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1d4ed8;
+}
+
+.note {
+    color: #6b7280;
+    font-size: 14px;
+    margin: 0;
+}

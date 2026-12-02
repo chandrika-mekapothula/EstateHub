@@ -1,4 +1,3 @@
-
 import styles from './PropertyFilters.module.css'
 
 export interface FilterState {

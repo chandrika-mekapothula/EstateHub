@@ -2,8 +2,8 @@
 import { Navigate, Outlet } from 'react-router-dom'
 import useAuth from '../../hooks/useAuth'
 import Header from '../Header/Header'
-import SideLayout from '../SideLayout/SideLayout'
 import styles from './MainLayout.module.css'
+import NavBar from '../NavBar/NavBar'
 
 const MainLayout = () => {
     const { isAuthenticated } = useAuth()
@@ -15,7 +15,7 @@ const MainLayout = () => {
     return (
         <div className={styles.layout}>
             <Header />
-            <SideLayout />
+            <NavBar />
             <main className={styles.content}>
                 <Outlet />
             </main>

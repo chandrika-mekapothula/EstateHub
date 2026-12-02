@@ -1,3 +1,5 @@
+export type PropertyCategory = "residential" | "commercial" | "agriculture"
+
 export interface Property {
     id: string;
     title: string;
@@ -9,6 +11,10 @@ export interface Property {
     furnishing: string;
     sqft: number;
     status: "buy" | "sell" | "rent";
+    category: PropertyCategory;
+    image: string;
+    isPopular?: boolean;
+    agentId?: string;
 }
 
 export interface LoanProduct {

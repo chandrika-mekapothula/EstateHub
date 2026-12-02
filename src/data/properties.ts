@@ -1,5 +1,22 @@
 import type { Property } from "../types/Property.type";
 
+const img = (id: string) =>
+    `https://images.unsplash.com/${id}?auto=format&fit=crop&w=800&q=80`;
+
+const apartmentImg = img("photo-1545324418-cc1a3fa10c00");
+const apartmentInteriorImg = img("photo-1522708323590-d24dbb6b0267");
+const studioImg = img("photo-1502672260266-1c1ef2d93688");
+const villaImg = img("photo-1600596542815-ffad4c1539a9");
+const houseImg = img("photo-1570129477492-45c003edd2be");
+const penthouseImg = img("photo-1486406146926-c627a92ad1ab");
+const officeImg = img("photo-1497366216548-37526070297c");
+const officeImg2 = img("photo-1497366811353-6870744d04b2");
+const showroomImg = img("photo-1441986300917-64674bd600d8");
+const landImg = img("photo-1500382017468-9049fed747ef");
+const farmImg = img("photo-1500076656116-558758c991c1");
+const fieldImg = img("photo-1472214103451-9374bd1c798e");
+const plotImg = img("photo-1464226184884-fa280b87c399");
+
 export const properties: Property[] = [
     {
         id: "P001",
@@ -11,7 +28,11 @@ export const properties: Property[] = [
         propertyType: "Apartment",
         furnishing: "Semi-Furnished",
         sqft: 1650,
-        status: "buy"
+        status: "buy",
+        category: "residential",
+        isPopular: true,
+        agentId: "A001",
+        image: apartmentImg
     },
     {
         id: "P002",
@@ -23,7 +44,11 @@ export const properties: Property[] = [
         propertyType: "Apartment",
         furnishing: "Furnished",
         sqft: 1100,
-        status: "buy"
+        status: "buy",
+        category: "residential",
+        isPopular: true,
+        agentId: "A002",
+        image: apartmentInteriorImg
     },
     {
         id: "P003",
@@ -35,7 +60,11 @@ export const properties: Property[] = [
         propertyType: "Villa",
         furnishing: "Unfurnished",
         sqft: 3200,
-        status: "buy"
+        status: "buy",
+        category: "residential",
+        isPopular: true,
+        agentId: "A003",
+        image: villaImg
     },
     {
         id: "P004",
@@ -47,7 +76,10 @@ export const properties: Property[] = [
         propertyType: "Studio",
         furnishing: "Furnished",
         sqft: 450,
-        status: "buy"
+        status: "buy",
+        category: "residential",
+        agentId: "A004",
+        image: studioImg
     },
     {
         id: "P005",
@@ -59,7 +91,10 @@ export const properties: Property[] = [
         propertyType: "Apartment",
         furnishing: "Semi-Furnished",
         sqft: 1400,
-        status: "sell"
+        status: "sell",
+        category: "residential",
+        agentId: "A005",
+        image: img("photo-1460317442991-0ec209397118")
     },
     {
         id: "P006",
@@ -71,7 +106,11 @@ export const properties: Property[] = [
         propertyType: "Penthouse",
         furnishing: "Fully Furnished",
         sqft: 2800,
-        status: "sell"
+        status: "sell",
+        category: "residential",
+        isPopular: true,
+        agentId: "A006",
+        image: penthouseImg
     },
     {
         id: "P007",
@@ -83,7 +122,10 @@ export const properties: Property[] = [
         propertyType: "Apartment",
         furnishing: "Furnished",
         sqft: 600,
-        status: "rent"
+        status: "rent",
+        category: "residential",
+        agentId: "A003",
+        image: img("photo-1493809842364-78817add7ffb")
     },
     {
         id: "P008",
@@ -95,7 +137,10 @@ export const properties: Property[] = [
         propertyType: "Apartment",
         furnishing: "Semi-Furnished",
         sqft: 1050,
-        status: "rent"
+        status: "rent",
+        category: "residential",
+        agentId: "A001",
+        image: img("photo-1560448204-e02f11c3d0e2")
     },
     {
         id: "P009",
@@ -107,7 +152,10 @@ export const properties: Property[] = [
         propertyType: "Apartment",
         furnishing: "Unfurnished",
         sqft: 1600,
-        status: "rent"
+        status: "rent",
+        category: "residential",
+        agentId: "A004",
+        image: houseImg
     },
     {
         id: "P010",
@@ -119,6 +167,161 @@ export const properties: Property[] = [
         propertyType: "Apartment",
         furnishing: "Semi-Furnished",
         sqft: 500,
-        status: "rent"
-    }
+        status: "rent",
+        category: "residential",
+        agentId: "A003",
+        image: img("photo-1554995207-c18c203602cb")
+    },
+    {
+        id: "P011",
+        title: "Corner Office Space",
+        locality: "Outer Ring Road",
+        city: "Bengaluru",
+        price: 9500000,
+        bhk: 0,
+        propertyType: "Office",
+        furnishing: "Semi-Furnished",
+        sqft: 2200,
+        status: "rent",
+        category: "commercial",
+        isPopular: true,
+        agentId: "A002",
+        image: officeImg
+    },
+    {
+        id: "P012",
+        title: "Retail Showroom",
+        locality: "MG Road",
+        city: "Bengaluru",
+        price: 48000,
+        bhk: 0,
+        propertyType: "Showroom",
+        furnishing: "Unfurnished",
+        sqft: 1800,
+        status: "rent",
+        category: "commercial",
+        agentId: "A001",
+        image: showroomImg
+    },
+    {
+        id: "P013",
+        title: "Grade A Office Floor",
+        locality: "BKC",
+        city: "Mumbai",
+        price: 350000,
+        bhk: 0,
+        propertyType: "Office",
+        furnishing: "Furnished",
+        sqft: 5000,
+        status: "rent",
+        category: "commercial",
+        isPopular: true,
+        agentId: "A004",
+        image: officeImg2
+    },
+    {
+        id: "P014",
+        title: "Commercial Plot",
+        locality: "Kondapur",
+        city: "Hyderabad",
+        price: 12000000,
+        bhk: 0,
+        propertyType: "Commercial Land",
+        furnishing: "Unfurnished",
+        sqft: 4000,
+        status: "buy",
+        category: "commercial",
+        agentId: "A005",
+        image: landImg
+    },
+    {
+        id: "P015",
+        title: "Agricultural Land - 5 Acres",
+        locality: "Shadnagar",
+        city: "Hyderabad",
+        price: 8500000,
+        bhk: 0,
+        propertyType: "Agricultural Land",
+        furnishing: "Unfurnished",
+        sqft: 217800,
+        status: "sell",
+        category: "agriculture",
+        agentId: "A006",
+        image: farmImg
+    },
+    {
+        id: "P016",
+        title: "Farm Land with Borewell",
+        locality: "Devanahalli",
+        city: "Bengaluru",
+        price: 6200000,
+        bhk: 0,
+        propertyType: "Agricultural Land",
+        furnishing: "Unfurnished",
+        sqft: 150000,
+        status: "sell",
+        category: "agriculture",
+        agentId: "A002",
+        image: fieldImg
+    },
+    {
+        id: "P017",
+        title: "Plot with Clear Title",
+        locality: "Kharadi",
+        city: "Pune",
+        price: 4500000,
+        bhk: 0,
+        propertyType: "Plot",
+        furnishing: "Unfurnished",
+        sqft: 2400,
+        status: "buy",
+        category: "agriculture",
+        agentId: "A003",
+        image: plotImg
+    },
+    {
+        id: "P018",
+        title: "Cozy 1BHK Apartment",
+        locality: "Hitech City",
+        city: "Hyderabad",
+        price: 22000,
+        bhk: 1,
+        propertyType: "Apartment",
+        furnishing: "Furnished",
+        sqft: 600,
+        status: "rent",
+        category: "residential",
+        agentId: "A003",
+        image: img("photo-1493809842364-78817add7ffb")
+    },
+    {
+        id: "P019",
+        title: "Cozy 1BHK Apartment",
+        locality: "Hitech City",
+        city: "Hyderabad",
+        price: 22000,
+        bhk: 1,
+        propertyType: "Apartment",
+        furnishing: "Furnished",
+        sqft: 600,
+        status: "rent",
+        category: "residential",
+        agentId: "A003",
+        image: img("photo-1493809842364-78817add7ffb")
+    },
+    {
+        id: "P020",
+        title: "Cozy 1BHK Apartment",
+        locality: "Hitech City",
+        city: "Hyderabad",
+        price: 22000,
+        bhk: 1,
+        propertyType: "Apartment",
+        furnishing: "Furnished",
+        sqft: 600,
+        status: "rent",
+        category: "residential",
+        agentId: "A003",
+        image: img("photo-1493809842364-78817add7ffb")
+    },
 ];

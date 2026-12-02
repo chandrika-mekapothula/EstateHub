@@ -7,7 +7,7 @@ const Login = () => {
     const { signIn, isAuthenticated } = useAuth()
 
     if (isAuthenticated) {
-        return <Navigate to='/buy' replace />
+        return <Navigate to='/home' replace />
     }
 
     return (
