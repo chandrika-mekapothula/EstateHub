@@ -6,8 +6,19 @@
     align-items: center;
     justify-content: center;
     z-index: 100;
+    background-image: url('../../assets/Home/SkyScraper.webp');
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
 }
-
+.logo{
+  font-size: 20px;
+  font-weight: 600;
+  background: #fff;
+  border-radius: 8px;
+ margin-bottom: 16px;
+  padding: 8px 120px;
+}
 .modal {
     background: #fff;
     border-radius: 12px;
