@@ -15,6 +15,16 @@ export interface Property {
     image: string;
     isPopular?: boolean;
     agentId?: string;
+    floor?: string;
+    totalFloors?: number;
+    transactionType?: string;
+    facing?: string;
+    ownership?: string;
+    constructionAge?: string;
+    overlooking?: string;
+    registrationCharges?: number;
+    amenities?: string[];
+    description?: string;
 }
 
 export interface LoanProduct {

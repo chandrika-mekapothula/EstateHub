@@ -232,13 +232,13 @@ const Home = () => {
             <section className={styles.section}>
                 <h2 className={styles.sectionTitle}>Tools</h2>
                 <div className={styles.toolGrid}>
-                    <NavLink to="/tools" className={styles.toolCard}>
+                    <NavLink to="/tools?tool=emi" className={styles.toolCard}>
                         <span className={styles.toolTitle}>EMI Calculator</span>
                         <span className={styles.toolDesc}>
                             Estimate your monthly home loan EMI
                         </span>
                     </NavLink>
-                    <NavLink to="/tools" className={styles.toolCard}>
+                    <NavLink to="/tools?tool=interior" className={styles.toolCard}>
                         <span className={styles.toolTitle}>Interior Budget Calculator</span>
                         <span className={styles.toolDesc}>
                             Plan interior costs for semi-furnished homes

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import type { Property } from '../../types/Property.type'
 import styles from './PropertyCard.module.css'
 
@@ -16,7 +17,7 @@ const formatPrice = (property: Property) => {
 
 const PropertyCard = ({ property }: Props) => {
     return (
-        <div className={styles.card}>
+        <Link to={`/property/${property.id}`} className={styles.card}>
             <img
                 src={property.image}
                 alt={property.title}
@@ -36,7 +37,7 @@ const PropertyCard = ({ property }: Props) => {
                     <span>{property.sqft.toLocaleString()} sqft</span>
                 </div>
             </div>
-        </div>
+        </Link>
     )
 }
 
