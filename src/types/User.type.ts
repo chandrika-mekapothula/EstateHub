@@ -1,4 +1,4 @@
-export type Screens = "home" | "buy" | "sell" | "rent" | "loans" | "tools"
+export type Screens = "home" | "buy" | "sell" | "rent" | "loans" | "tools" | "dashboard"
 export interface User {
     id: string;
     name: string;
@@ -6,9 +6,12 @@ export interface User {
     role: string;
     accessibleScreens: Screens[];
 }
+export interface UserCredential extends User {
+    password: string;
+}
 export interface AuthContextType {
     user: User | null;
     isAuthenticated: boolean;
-    signIn: () => void;
+    signIn: (email: string, password: string) => boolean;
     signOut: () => void;
 }

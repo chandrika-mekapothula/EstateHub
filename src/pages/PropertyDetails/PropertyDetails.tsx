@@ -1,4 +1,4 @@
-import { Link, NavLink, useParams } from 'react-router-dom'
+import { NavLink, useParams } from 'react-router-dom'
 import { properties } from '../../data/properties'
 import { getPropertyDetails } from '../../data/propertyDetails'
 import styles from './PropertyDetails.module.css'
@@ -20,9 +20,9 @@ const PropertyDetails = () => {
                 <p className={styles.empty}>
                     The property you're looking for doesn't exist or has been removed.
                 </p>
-                <Link to="/buy" className={styles.backLink}>
+                {/* <Link to="/buy" className={styles.backLink}>
                     ← Back to listings
-                </Link>
+                </Link> */}
             </div>
         )
     }
@@ -42,9 +42,9 @@ const PropertyDetails = () => {
 
     return (
         <div className={styles.page}>
-            <Link to={`/${property.status === 'buy' ? 'buy' : property.status === 'sell' ? 'sell' : 'rent'}`} className={styles.backLink}>
+            {/* <Link to={`/${property.status === 'buy' ? 'buy' : property.status === 'sell' ? 'sell' : 'rent'}`} className={styles.backLink}>
                 ← Back to listings
-            </Link>
+            </Link> */}
 
             <section className={styles.section}>
                 <h2 className={styles.title}>{details.title}</h2>

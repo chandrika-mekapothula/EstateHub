@@ -11,7 +11,7 @@ const Tools = () => {
         return (
             <div className={styles.page}>
                 <Link to="/tools" className={styles.backLink}>
-                    ← Back to Tools
+                    ← Tools
                 </Link>
                 <section className={styles.section}>
                     <h3 className={styles.sectionTitle}>

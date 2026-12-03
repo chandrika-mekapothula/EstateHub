@@ -5,6 +5,7 @@ import type { Screens } from '../../types/User.type'
 import styles from './NavBar.module.css'
 
 const navItems: { screen: Screens; label: string; path: string }[] = [
+    { screen: 'dashboard', label: 'Dashboard', path: '/dashboard' },
     { screen: 'home', label: 'Home', path: '/home' },
     { screen: 'buy', label: 'Buy', path: '/buy' },
     { screen: 'sell', label: 'Sell', path: '/sell' },

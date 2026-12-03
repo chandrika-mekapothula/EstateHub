@@ -35,13 +35,15 @@
 
 .backLink {
     align-self: flex-start;
-    font-size: 14px;
+    font-size: 16px;
     color: #2563eb;
     text-decoration: none;
 }
 
 .backLink:hover {
-    text-decoration: underline;
+    /* text-decoration: underline; */
+    font-weight: 500;
+    font-size: 17px;
 }
 
 .toolGrid {

@@ -11,6 +11,7 @@ import Tools from '../pages/Tools/Tools'
 import UnAuthorized from '../pages/unAuthorized/unAuthorized'
 import NotFound from '../pages/NotFound/NotFound'
 import PropertyDetails from '../pages/PropertyDetails/PropertyDetails'
+import Dashboard from '../pages/Dashboard/Dashboard'
 
 const AppRoutes = () => {
     return (
@@ -34,6 +35,9 @@ const AppRoutes = () => {
                 </Route>
                 <Route element={<ProtectedRoute screen='tools' />}>
                     <Route path='/tools' element={<Tools />} />
+                </Route>
+                <Route element={<ProtectedRoute screen='dashboard' />}>
+                    <Route path='/dashboard' element={<Dashboard />} />
                 </Route>
                 <Route path='/property/:id' element={<PropertyDetails />} />
             </Route>
