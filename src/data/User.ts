@@ -23,9 +23,9 @@ export const users: UserCredential[] = [
     },
     {
         id: "102",
-        name: "Buyer User",
-        email: "buyer@gmail.com",
-        password: "buyer123",
+        name: " User",
+        email: "user@gmail.com",
+        password: "user123",
         role: "buyer",
         accessibleScreens: [...standardScreens],
     },

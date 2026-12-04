@@ -4,6 +4,8 @@
     justify-content: center;
     min-height: 100vh;
     background: #f3f4f6;
+    background-image: url('../../assets/Home/SkyScraper.webp');
+    background-size: cover;
 }
 
 .card {
